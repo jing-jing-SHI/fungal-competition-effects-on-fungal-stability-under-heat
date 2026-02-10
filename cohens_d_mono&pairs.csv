@@ -1,0 +1,9 @@
+Cohens_d,CI,CI_low,CI_high,Comparison,Culture,Nutrient,Response
+-1.013903254,0.95,-1.668134492,-0.347893357,rg_mono_low_1,monocultures,low,resistance
+0.65415825,0.95,0.013196069,1.286979827,rg_mono_low_2,monocultures,low,recovery
+-1.011959942,0.95,-1.66605018,-0.346108479,rg_mono_high_1,monocultures,high,resistance
+-0.093631678,0.95,-0.713168488,0.527131591,rg_mono_high_2,monocultures,high,recovery
+-0.907228164,0.95,-1.281535984,-0.529426077,rg_pair_low_1,pairwise cultures,low,resistance
+0.088286132,0.95,-0.269916232,0.446115163,rg_pair_low_2,pairwise cultures,low,recovery
+0.05043502,0.95,-0.30756824,0.408224873,rg_pair_high_1,pairwise cultures,high,resistance
+-0.182060748,0.95,-0.540267289,0.176913341,rg_pair_high_2,pairwise cultures,high,recovery

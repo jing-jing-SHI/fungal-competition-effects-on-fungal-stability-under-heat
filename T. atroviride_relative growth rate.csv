@@ -1,0 +1,81 @@
+ID,Rep,Code,Letter,Species,Culture,Temperature,TEMP,Nutrient,Growth_rate_1,Growth_rate_2
+11,1,C20R,C,T. atroviride,mono,control,1,high,0.243409722,0.401729167
+12,2,C20R,C,T. atroviride,mono,control,1,high,0.236826389,0.394055556
+13,3,C20R,C,T. atroviride,mono,control,1,high,0.229875,0.418618056
+14,4,C20R,C,T. atroviride,mono,control,1,high,0.249680556,0.353472222
+15,5,C20R,C,T. atroviride,mono,control,1,high,0.2354375,0.416611111
+26,1,AC20R,AC,T. atroviride,with M. elata,control,1,high,0.254243056,0.411576389
+27,2,AC20R,AC,T. atroviride,with M. elata,control,1,high,0.249166667,0.421715278
+28,3,AC20R,AC,T. atroviride,with M. elata,control,1,high,0.241090278,0.399513889
+29,4,AC20R,AC,T. atroviride,with M. elata,control,1,high,0.255791667,0.416423611
+30,5,AC20R,AC,T. atroviride,with M. elata,control,1,high,0.221715278,0.431895833
+36,1,BC20R,BC,T. atroviride,with M. sextelata,control,1,high,0.263048611,0.402847222
+37,2,BC20R,BC,T. atroviride,with M. sextelata,control,1,high,0.254326389,0.425111111
+38,3,BC20R,BC,T. atroviride,with M. sextelata,control,1,high,0.238256944,0.401104167
+39,4,BC20R,BC,T. atroviride,with M. sextelata,control,1,high,0.223520833,0.407256944
+40,5,BC20R,BC,T. atroviride,with M. sextelata,control,1,high,0.231638889,0.386090278
+46,1,CD20R,CD,T. atroviride,with T. rossicum,control,1,high,0.225069444,0.408319444
+47,2,CD20R,CD,T. atroviride,with T. rossicum,control,1,high,0.248972222,0.385208333
+48,3,CD20R,CD,T. atroviride,with T. rossicum,control,1,high,0.249951389,0.407555556
+49,4,CD20R,CD,T. atroviride,with T. rossicum,control,1,high,0.199868056,0.5596875
+50,5,CD20R,CD,T. atroviride,with T. rossicum,control,1,high,0.204618056,0.399493056
+66,1,C30R,C,T. atroviride,mono,heat,2,high,0.217465278,0.316986111
+67,2,C30R,C,T. atroviride,mono,heat,2,high,0.194916667,0.506979167
+68,3,C30R,C,T. atroviride,mono,heat,2,high,0.244729167,0.354034722
+69,4,C30R,C,T. atroviride,mono,heat,2,high,0.235777778,0.385458333
+70,5,C30R,C,T. atroviride,mono,heat,2,high,0.257083333,0.400777778
+81,1,AC30R,AC,T. atroviride,with M. elata,heat,2,high,0.232284722,0.307277778
+82,2,AC30R,AC,T. atroviride,with M. elata,heat,2,high,0.211104167,0.348090278
+83,3,AC30R,AC,T. atroviride,with M. elata,heat,2,high,0.153236111,0.423875
+84,4,AC30R,AC,T. atroviride,with M. elata,heat,2,high,0.090368056,0.423243056
+85,5,AC30R,AC,T. atroviride,with M. elata,heat,2,high,0.177923611,0.369840278
+91,1,BC30R,BC,T. atroviride,with M. sextelata,heat,2,high,0.242576389,0.301798611
+92,2,BC30R,BC,T. atroviride,with M. sextelata,heat,2,high,0.218409722,0.3118125
+93,3,BC30R,BC,T. atroviride,with M. sextelata,heat,2,high,0.248979167,0.321388889
+94,4,BC30R,BC,T. atroviride,with M. sextelata,heat,2,high,0.304930556,0.425611111
+95,5,BC30R,BC,T. atroviride,with M. sextelata,heat,2,high,0.279833333,0.268868056
+101,1,CD30R,CD,T. atroviride,with T. rossicum,heat,2,high,0.207764306,0.413124583
+102,2,CD30R,CD,T. atroviride,with T. rossicum,heat,2,high,0.230632708,0.499540903
+103,3,CD30R,CD,T. atroviride,with T. rossicum,heat,2,high,0.193309444,0.397037778
+104,4,CD30R,CD,T. atroviride,with T. rossicum,heat,2,high,0.20753625,0.33727625
+105,5,CD30R,CD,T. atroviride,with T. rossicum,heat,2,high,0.183604444,0.380826111
+121,1,C20P,C,T. atroviride,mono,control,1,low,0.186666667,0.349013889
+122,2,C20P,C,T. atroviride,mono,control,1,low,0.161840278,0.339652778
+123,3,C20P,C,T. atroviride,mono,control,1,low,0.156541667,0.204194444
+124,4,C20P,C,T. atroviride,mono,control,1,low,0.176569444,0.230486111
+125,5,C20P,C,T. atroviride,mono,control,1,low,0.169868056,0.311090278
+136,1,AC20P,AC,T. atroviride,with M. elata,control,1,low,0.376145833,0.2364375
+137,2,AC20P,AC,T. atroviride,with M. elata,control,1,low,0.370743056,0.284659722
+138,3,AC20P,AC,T. atroviride,with M. elata,control,1,low,0.396229167,-0.001145833
+139,4,AC20P,AC,T. atroviride,with M. elata,control,1,low,0.3731875,0.030333333
+140,5,AC20P,AC,T. atroviride,with M. elata,control,1,low,0.256381944,0.290326389
+146,1,BC20P,BC,T. atroviride,with M. sextelata,control,1,low,0.196527778,0.356791667
+147,2,BC20P,BC,T. atroviride,with M. sextelata,control,1,low,0.188305556,0.346763889
+148,3,BC20P,BC,T. atroviride,with M. sextelata,control,1,low,0.162013889,0.277173611
+149,4,BC20P,BC,T. atroviride,with M. sextelata,control,1,low,0.171236111,0.325798611
+150,5,BC20P,BC,T. atroviride,with M. sextelata,control,1,low,0.175284722,0.35225
+156,1,CD20P,CD,T. atroviride,with T. rossicum,control,1,low,0.229909722,0.405569444
+157,2,CD20P,CD,T. atroviride,with T. rossicum,control,1,low,0.1805,0.308479167
+158,3,CD20P,CD,T. atroviride,with T. rossicum,control,1,low,0.270506944,0.400479167
+159,4,CD20P,CD,T. atroviride,with T. rossicum,control,1,low,0.154118056,0.220569444
+160,5,CD20P,CD,T. atroviride,with T. rossicum,control,1,low,0.1733125,0.368875
+176,1,C30P,C,T. atroviride,mono,heat,2,low,0.1759375,0.696541667
+177,2,C30P,C,T. atroviride,mono,heat,2,low,0.236076389,0.285298611
+178,3,C30P,C,T. atroviride,mono,heat,2,low,0.226409722,0.406361111
+179,4,C30P,C,T. atroviride,mono,heat,2,low,0.212215278,0.329416667
+180,5,C30P,C,T. atroviride,mono,heat,2,low,0.2185,0.355743056
+191,1,AC30P,AC,T. atroviride,with M. elata,heat,2,low,0.182180556,0.513534722
+192,2,AC30P,AC,T. atroviride,with M. elata,heat,2,low,0.130506944,0.405097222
+193,3,AC30P,AC,T. atroviride,with M. elata,heat,2,low,0.125006944,0.410256944
+194,4,AC30P,AC,T. atroviride,with M. elata,heat,2,low,0.1495,0.3059375
+195,5,AC30P,AC,T. atroviride,with M. elata,heat,2,low,0.095916667,0.415770833
+201,1,BC30P,BC,T. atroviride,with M. sextelata,heat,2,low,0.216083333,0.352618056
+202,2,BC30P,BC,T. atroviride,with M. sextelata,heat,2,low,0.241222222,0.353569444
+203,3,BC30P,BC,T. atroviride,with M. sextelata,heat,2,low,0.2968125,0.360479167
+204,4,BC30P,BC,T. atroviride,with M. sextelata,heat,2,low,0.171069444,0.262819444
+205,5,BC30P,BC,T. atroviride,with M. sextelata,heat,2,low,0.208395833,0.347513889
+211,1,CD30P,CD,T. atroviride,with T. rossicum,heat,2,low,0.566625,0.101513889
+212,2,CD30P,CD,T. atroviride,with T. rossicum,heat,2,low,0.20125,0.348527778
+213,3,CD30P,CD,T. atroviride,with T. rossicum,heat,2,low,0.200888889,0.19625
+214,4,CD30P,CD,T. atroviride,with T. rossicum,heat,2,low,0.230388889,0.255631944
+215,5,CD30P,CD,T. atroviride,with T. rossicum,heat,2,low,0.181979167,0.316395833

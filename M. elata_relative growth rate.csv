@@ -1,0 +1,81 @@
+ID,Rep,Code,Letter,Species,Culture,Temperature,TEMP,Nutrient,Growth_rate_1,Growth_rate_2
+1,1,A20R,A,M. elata,mono,control,1,high,0.355875,0.4705
+2,2,A20R,A,M. elata,mono,control,1,high,0.349638889,0.462194444
+3,3,A20R,A,M. elata,mono,control,1,high,0.372736111,0.487013889
+4,4,A20R,A,M. elata,mono,control,1,high,0.3286875,0.522854167
+5,5,A20R,A,M. elata,mono,control,1,high,0.339756944,0.461090278
+21,1,AB20R,AB,M. elata,with M. sextelata,control,1,high,0.341652778,0.411694444
+22,2,AB20R,AB,M. elata,with M. sextelata,control,1,high,0.337590278,0.453423611
+23,3,AB20R,AB,M. elata,with M. sextelata,control,1,high,0.386527778,0.396770833
+24,4,AB20R,AB,M. elata,with M. sextelata,control,1,high,0.379006944,0.398347222
+25,5,AB20R,AB,M. elata,with M. sextelata,control,1,high,0.368375,0.426833333
+26,1,AC20R,AC,M. elata,with T. atroviride,control,1,high,0.334826389,0.390819444
+27,2,AC20R,AC,M. elata,with T. atroviride,control,1,high,0.392708333,0.3523125
+28,3,AC20R,AC,M. elata,with T. atroviride,control,1,high,0.393111111,0.345673611
+29,4,AC20R,AC,M. elata,with T. atroviride,control,1,high,0.377118056,0.358402778
+30,5,AC20R,AC,M. elata,with T. atroviride,control,1,high,0.3909375,0.352763889
+31,1,AD20R,AD,M. elata,with T. rossicum,control,1,high,0.329229167,0.459236111
+32,2,AD20R,AD,M. elata,with T. rossicum,control,1,high,0.348708333,0.431902778
+33,3,AD20R,AD,M. elata,with T. rossicum,control,1,high,0.330763889,0.434277778
+34,4,AD20R,AD,M. elata,with T. rossicum,control,1,high,0.328520833,0.473652778
+35,5,AD20R,AD,M. elata,with T. rossicum,control,1,high,0.365784722,0.432270833
+56,1,A30R,A,M. elata,mono,heat,2,high,0.155236111,0.576729167
+57,2,A30R,A,M. elata,mono,heat,2,high,0.229111111,0.570555556
+58,3,A30R,A,M. elata,mono,heat,2,high,0.234923611,0.565069444
+59,4,A30R,A,M. elata,mono,heat,2,high,0.267666667,0.573166667
+60,5,A30R,A,M. elata,mono,heat,2,high,0.221583333,0.568909722
+76,1,AB30R,AB,M. elata,with M. sextelata,heat,2,high,0.189229167,0.520652778
+77,2,AB30R,AB,M. elata,with M. sextelata,heat,2,high,0.211645833,0.491680556
+78,3,AB30R,AB,M. elata,with M. sextelata,heat,2,high,0.184527778,0.598243056
+79,4,AB30R,AB,M. elata,with M. sextelata,heat,2,high,0.286569444,0.4710625
+80,5,AB30R,AB,M. elata,with M. sextelata,heat,2,high,0.172534722,0.333652778
+81,1,AC30R,AC,M. elata,with T. atroviride,heat,2,high,0.213180556,0.316083333
+82,2,AC30R,AC,M. elata,with T. atroviride,heat,2,high,0.243618056,-0.019333333
+83,3,AC30R,AC,M. elata,with T. atroviride,heat,2,high,0.226159722,-0.045611111
+84,4,AC30R,AC,M. elata,with T. atroviride,heat,2,high,0.243,-0.132576389
+85,5,AC30R,AC,M. elata,with T. atroviride,heat,2,high,0.217951389,0.000201389
+86,1,AD30R,AD,M. elata,with T. rossicum,heat,2,high,0.242729167,0.393097222
+87,2,AD30R,AD,M. elata,with T. rossicum,heat,2,high,0.198576389,0.414576389
+88,3,AD30R,AD,M. elata,with T. rossicum,heat,2,high,0.190152778,0.457680556
+89,4,AD30R,AD,M. elata,with T. rossicum,heat,2,high,0.202930556,0.455180556
+90,5,AD30R,AD,M. elata,with T. rossicum,heat,2,high,0.250201389,0.4196875
+111,1,A20P,A,M. elata,mono,control,1,low,0.292902778,0.321722222
+112,2,A20P,A,M. elata,mono,control,1,low,0.396298611,0.471013889
+113,3,A20P,A,M. elata,mono,control,1,low,0.370541667,0.499465278
+114,4,A20P,A,M. elata,mono,control,1,low,0.395222222,0.479909722
+115,5,A20P,A,M. elata,mono,control,1,low,0.400659722,0.471048611
+131,1,AB20P,AB,M. elata,with M. sextelata,control,1,low,0.428770833,0.373909722
+132,2,AB20P,AB,M. elata,with M. sextelata,control,1,low,0.414659722,0.379111111
+133,3,AB20P,AB,M. elata,with M. sextelata,control,1,low,0.392298611,0.434131944
+134,4,AB20P,AB,M. elata,with M. sextelata,control,1,low,0.381777778,0.383013889
+135,5,AB20P,AB,M. elata,with M. sextelata,control,1,low,0.420152778,0.385763889
+136,1,AC20P,AC,M. elata,with T. atroviride,control,1,low,0.202201389,0.594555556
+137,2,AC20P,AC,M. elata,with T. atroviride,control,1,low,0.215125,0.582131944
+138,3,AC20P,AC,M. elata,with T. atroviride,control,1,low,0.162423611,0.6319375
+139,4,AC20P,AC,M. elata,with T. atroviride,control,1,low,0.164847222,0.604326389
+140,5,AC20P,AC,M. elata,with T. atroviride,control,1,low,0.172104167,0.444118056
+141,1,AD20P,AD,M. elata,with T. rossicum,control,1,low,0.371215278,0.418472222
+142,2,AD20P,AD,M. elata,with T. rossicum,control,1,low,0.406416667,0.397430556
+143,3,AD20P,AD,M. elata,with T. rossicum,control,1,low,0.392583333,0.400916667
+144,4,AD20P,AD,M. elata,with T. rossicum,control,1,low,0.376645833,0.415902778
+145,5,AD20P,AD,M. elata,with T. rossicum,control,1,low,0.275277778,0.348277778
+166,1,A30P,A,M. elata,mono,heat,2,low,0.1290625,0.584229167
+167,2,A30P,A,M. elata,mono,heat,2,low,0.125520833,0.581548611
+168,3,A30P,A,M. elata,mono,heat,2,low,0.159347222,0.5664375
+169,4,A30P,A,M. elata,mono,heat,2,low,0.136972222,0.554284722
+170,5,A30P,A,M. elata,mono,heat,2,low,0.141618056,0.571381944
+186,1,AB30P,AB,M. elata,with M. sextelata,heat,2,low,0.163194444,0.586847222
+187,2,AB30P,AB,M. elata,with M. sextelata,heat,2,low,0.177319444,0.564645833
+188,3,AB30P,AB,M. elata,with M. sextelata,heat,2,low,0.146055556,0.601506944
+189,4,AB30P,AB,M. elata,with M. sextelata,heat,2,low,0.135125,0.599229167
+190,5,AB30P,AB,M. elata,with M. sextelata,heat,2,low,0.150895833,0.492347222
+191,1,AC30P,AC,M. elata,with T. atroviride,heat,2,low,0.3674375,-0.165784722
+192,2,AC30P,AC,M. elata,with T. atroviride,heat,2,low,0.206277778,-0.022444444
+193,3,AC30P,AC,M. elata,with T. atroviride,heat,2,low,0.203881944,0.158659722
+194,4,AC30P,AC,M. elata,with T. atroviride,heat,2,low,0.190375,0.390479167
+195,5,AC30P,AC,M. elata,with T. atroviride,heat,2,low,0.204027778,-0.093131944
+196,1,AD30P,AD,M. elata,with T. rossicum,heat,2,low,0.1544375,0.521534722
+197,2,AD30P,AD,M. elata,with T. rossicum,heat,2,low,0.168659722,0.4945
+198,3,AD30P,AD,M. elata,with T. rossicum,heat,2,low,0.161506944,0.522958333
+199,4,AD30P,AD,M. elata,with T. rossicum,heat,2,low,0.238513889,0.522034722
+200,5,AD30P,AD,M. elata,with T. rossicum,heat,2,low,0.168756944,0.489319444

@@ -1,0 +1,17 @@
+Cohens_d,CI,CI_low,CI_high,Comparison,Nutrient,Response,Species,Competitor,Culture
+0.597323112,0.95,-0.692614407,1.852514851,Tr_mono_low_1,low,resistance,T. rossicum,none,monoculture
+-0.601747697,0.95,-1.857308223,0.688788662,Tr_mono_low_2,low,recovery,T. rossicum,none,monoculture
+-6.650729915,0.95,-10.05479581,-3.207236172,Tr_mono_high_1,high,resistance,T. rossicum,none,monoculture
+-2.305313156,0.95,-3.930789984,-0.603232963,Tr_mono_high_2,high,recovery,T. rossicum,none,monoculture
+0.913200311,0.95,-0.426982337,2.203750794,Tr_Me_low_1,low,resistance,T. rossicum,M. elata,pairwise culture
+-0.312764124,0.95,-1.552025566,0.945408743,Tr_Me_low_2,low,recovery,T. rossicum,M. elata,pairwise culture
+-2.106940822,0.95,-3.670779412,-0.467199066,Tr_Me_high_1,high,resistance,T. rossicum,M. elata,pairwise culture
+1.389788116,0.95,-0.051833131,2.765868711,Tr_Me_high_2,high,recovery,T. rossicum,M. elata,pairwise culture
+-0.474056706,0.95,-1.72045677,0.800463203,Tr_Ms_low_1,low,resistance,T. rossicum,M. sextelata,pairwise culture
+0.199715792,0.95,-1.049695543,1.436943849,Tr_Ms_low_2,low,recovery,T. rossicum,M. sextelata,pairwise culture
+-2.821488861,0.95,-4.62199746,-0.94537151,Tr_Ms_high_1,high,resistance,T. rossicum,M. sextelata,pairwise culture
+2.483769173,0.95,0.723324689,4.167554288,Tr_Ms_high_2,high,recovery,T. rossicum,M. sextelata,pairwise culture
+0.254977674,0.95,-0.998433241,1.492893858,Tr_Ta_low_1,low,resistance,T. rossicum,T. atroviride,pairwise culture
+-0.386497739,0.95,-1.628404098,0.878597467,Tr_Ta_low_2,low,recovery,T. rossicum,T. atroviride,pairwise culture
+0.615224972,0.95,-0.677154886,1.871931417,Tr_Ta_high_1,high,resistance,T. rossicum,T. atroviride,pairwise culture
+-0.614744525,0.95,-1.871409625,0.677569152,Tr_Ta_high_2,high,recovery,T. rossicum,T. atroviride,pairwise culture

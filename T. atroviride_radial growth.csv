@@ -1,0 +1,401 @@
+﻿X,ID,Rep,Code,Letter,Species,Taxa.Interaction,Temperature,Nutrient,Time_point,radius
+51,11,1,C20R,C,C,monoculture,20,high,0,0
+52,11,1,C20R,C,C,monoculture,20,high,1,4.17575
+53,11,1,C20R,C,C,monoculture,20,high,2,11.68366667
+54,11,1,C20R,C,C,monoculture,20,high,3,21.186
+55,11,1,C20R,C,C,monoculture,20,high,4,30.96666667
+56,12,2,C20R,C,C,monoculture,20,high,0,0
+57,12,2,C20R,C,C,monoculture,20,high,1,4.33375
+58,12,2,C20R,C,C,monoculture,20,high,2,11.36766667
+59,12,2,C20R,C,C,monoculture,20,high,3,21.68933333
+60,12,2,C20R,C,C,monoculture,20,high,4,30.28233333
+61,13,3,C20R,C,C,monoculture,20,high,0,0
+62,13,3,C20R,C,C,monoculture,20,high,1,4.002
+63,13,3,C20R,C,C,monoculture,20,high,2,11.034
+64,13,3,C20R,C,C,monoculture,20,high,3,20.97666667
+65,13,3,C20R,C,C,monoculture,20,high,4,31.12766667
+66,14,4,C20R,C,C,monoculture,20,high,0,0
+67,14,4,C20R,C,C,monoculture,20,high,1,4.77275
+68,14,4,C20R,C,C,monoculture,20,high,2,11.98466667
+69,14,4,C20R,C,C,monoculture,20,high,3,20.76866667
+70,14,4,C20R,C,C,monoculture,20,high,4,28.95133333
+71,15,5,C20R,C,C,monoculture,20,high,0,0
+72,15,5,C20R,C,C,monoculture,20,high,1,3.81025
+73,15,5,C20R,C,C,monoculture,20,high,2,11.301
+74,15,5,C20R,C,C,monoculture,20,high,3,21.13933333
+75,15,5,C20R,C,C,monoculture,20,high,4,31.29833333
+176,26,1,AC20R,AC,C,with M. elata,20,high,0,0
+177,26,1,AC20R,AC,C,with M. elata,20,high,1,4.2
+178,26,1,AC20R,AC,C,with M. elata,20,high,2,12.20366667
+179,26,1,AC20R,AC,C,with M. elata,20,high,3,22.137
+180,26,1,AC20R,AC,C,with M. elata,20,high,4,31.95933333
+181,27,2,AC20R,AC,C,with M. elata,20,high,0,0
+182,27,2,AC20R,AC,C,with M. elata,20,high,1,4.250333333
+183,27,2,AC20R,AC,C,with M. elata,20,high,2,11.96
+184,27,2,AC20R,AC,C,with M. elata,20,high,3,21.59766667
+185,27,2,AC20R,AC,C,with M. elata,20,high,4,32.20233333
+186,28,3,AC20R,AC,C,with M. elata,20,high,0,0
+187,28,3,AC20R,AC,C,with M. elata,20,high,1,3.864
+188,28,3,AC20R,AC,C,with M. elata,20,high,2,11.57233333
+189,28,3,AC20R,AC,C,with M. elata,20,high,3,21.488
+190,28,3,AC20R,AC,C,with M. elata,20,high,4,30.749
+191,29,4,AC20R,AC,C,with M. elata,20,high,0,0
+192,29,4,AC20R,AC,C,with M. elata,20,high,1,4.514333333
+193,29,4,AC20R,AC,C,with M. elata,20,high,2,12.278
+194,29,4,AC20R,AC,C,with M. elata,20,high,3,22.854
+195,29,4,AC20R,AC,C,with M. elata,20,high,4,32.26633333
+196,30,5,AC20R,AC,C,with M. elata,20,high,0,0
+197,30,5,AC20R,AC,C,with M. elata,20,high,1,3.579666667
+198,30,5,AC20R,AC,C,with M. elata,20,high,2,10.64233333
+199,30,5,AC20R,AC,C,with M. elata,20,high,3,21.225
+200,30,5,AC20R,AC,C,with M. elata,20,high,4,31.37333333
+276,36,1,BC20R,BC,C,with M. sextelata,20,high,0,0
+277,36,1,BC20R,BC,C,with M. sextelata,20,high,1,4.034333333
+278,36,1,BC20R,BC,C,with M. sextelata,20,high,2,12.62633333
+279,36,1,BC20R,BC,C,with M. sextelata,20,high,3,21.97166667
+280,36,1,BC20R,BC,C,with M. sextelata,20,high,4,31.963
+281,37,2,BC20R,BC,C,with M. sextelata,20,high,0,0
+282,37,2,BC20R,BC,C,with M. sextelata,20,high,1,4.616333333
+283,37,2,BC20R,BC,C,with M. sextelata,20,high,2,12.20766667
+284,37,2,BC20R,BC,C,with M. sextelata,20,high,3,22.01933333
+285,37,2,BC20R,BC,C,with M. sextelata,20,high,4,32.613
+286,38,3,BC20R,BC,C,with M. sextelata,20,high,0,0
+287,38,3,BC20R,BC,C,with M. sextelata,20,high,1,4.499
+288,38,3,BC20R,BC,C,with M. sextelata,20,high,2,11.43633333
+289,38,3,BC20R,BC,C,with M. sextelata,20,high,3,20.87133333
+290,38,3,BC20R,BC,C,with M. sextelata,20,high,4,30.68933333
+291,39,4,BC20R,BC,C,with M. sextelata,20,high,0,0
+292,39,4,BC20R,BC,C,with M. sextelata,20,high,1,3.218666667
+293,39,4,BC20R,BC,C,with M. sextelata,20,high,2,10.729
+294,39,4,BC20R,BC,C,with M. sextelata,20,high,3,20.04933333
+295,39,4,BC20R,BC,C,with M. sextelata,20,high,4,30.27733333
+296,40,5,BC20R,BC,C,with M. sextelata,20,high,0,0
+297,40,5,BC20R,BC,C,with M. sextelata,20,high,1,3.909
+298,40,5,BC20R,BC,C,with M. sextelata,20,high,2,11.11866667
+299,40,5,BC20R,BC,C,with M. sextelata,20,high,3,22.11733333
+300,40,5,BC20R,BC,C,with M. sextelata,20,high,4,29.651
+351,46,1,CD20R,CD,C,with T. rossicum,20,high,0,0
+352,46,1,CD20R,CD,C,with T. rossicum,20,high,1,4.563
+353,46,1,CD20R,CD,C,with T. rossicum,20,high,2,10.80333333
+354,46,1,CD20R,CD,C,with T. rossicum,20,high,3,23.752
+355,46,1,CD20R,CD,C,with T. rossicum,20,high,4,30.40266667
+356,47,2,CD20R,CD,C,with T. rossicum,20,high,0,0
+357,47,2,CD20R,CD,C,with T. rossicum,20,high,1,4.578
+358,47,2,CD20R,CD,C,with T. rossicum,20,high,2,11.95066667
+359,47,2,CD20R,CD,C,with T. rossicum,20,high,3,20.926
+360,47,2,CD20R,CD,C,with T. rossicum,20,high,4,30.44066667
+361,48,3,CD20R,CD,C,with T. rossicum,20,high,0,0
+362,48,3,CD20R,CD,C,with T. rossicum,20,high,1,4.332666667
+363,48,3,CD20R,CD,C,with T. rossicum,20,high,2,11.99766667
+364,48,3,CD20R,CD,C,with T. rossicum,20,high,3,22.08266667
+365,48,3,CD20R,CD,C,with T. rossicum,20,high,4,31.56033333
+366,49,4,CD20R,CD,C,with T. rossicum,20,high,0,0
+367,49,4,CD20R,CD,C,with T. rossicum,20,high,1,4.101
+368,49,4,CD20R,CD,C,with T. rossicum,20,high,2,9.593666667
+369,49,4,CD20R,CD,C,with T. rossicum,20,high,3,28.089
+370,49,4,CD20R,CD,C,with T. rossicum,20,high,4,36.45866667
+371,50,5,CD20R,CD,C,with T. rossicum,20,high,0,0
+372,50,5,CD20R,CD,C,with T. rossicum,20,high,1,3.631666667
+373,50,5,CD20R,CD,C,with T. rossicum,20,high,2,9.821666667
+374,50,5,CD20R,CD,C,with T. rossicum,20,high,3,20.287
+375,50,5,CD20R,CD,C,with T. rossicum,20,high,4,28.99733333
+551,66,1,C30R,C,C,monoculture,30,high,0,0
+552,66,1,C30R,C,C,monoculture,30,high,1,5.495333333
+553,66,1,C30R,C,C,monoculture,30,high,2,10.43833333
+554,66,1,C30R,C,C,monoculture,30,high,3,22.32166667
+555,66,1,C30R,C,C,monoculture,30,high,4,25.65366667
+556,67,2,C30R,C,C,monoculture,30,high,0,0
+557,67,2,C30R,C,C,monoculture,30,high,1,5.192
+558,67,2,C30R,C,C,monoculture,30,high,2,9.356
+559,67,2,C30R,C,C,monoculture,30,high,3,23.77
+560,67,2,C30R,C,C,monoculture,30,high,4,33.691
+561,68,3,C30R,C,C,monoculture,30,high,0,0
+562,68,3,C30R,C,C,monoculture,30,high,1,5.572
+563,68,3,C30R,C,C,monoculture,30,high,2,11.747
+564,68,3,C30R,C,C,monoculture,30,high,3,24.28066667
+565,68,3,C30R,C,C,monoculture,30,high,4,28.74066667
+566,69,4,C30R,C,C,monoculture,30,high,0,0
+567,69,4,C30R,C,C,monoculture,30,high,1,5.072333333
+568,69,4,C30R,C,C,monoculture,30,high,2,11.31733333
+569,69,4,C30R,C,C,monoculture,30,high,3,25.03333333
+570,69,4,C30R,C,C,monoculture,30,high,4,29.81933333
+571,70,5,C30R,C,C,monoculture,30,high,0,0
+572,70,5,C30R,C,C,monoculture,30,high,1,5.279666667
+573,70,5,C30R,C,C,monoculture,30,high,2,12.34
+574,70,5,C30R,C,C,monoculture,30,high,3,25.41833333
+575,70,5,C30R,C,C,monoculture,30,high,4,31.57733333
+676,81,1,AC30R,AC,C,with M. elata,30,high,0,0
+677,81,1,AC30R,AC,C,with M. elata,30,high,1,5.493
+678,81,1,AC30R,AC,C,with M. elata,30,high,2,11.14966667
+679,81,1,AC30R,AC,C,with M. elata,30,high,3,19.74333333
+680,81,1,AC30R,AC,C,with M. elata,30,high,4,25.899
+681,82,2,AC30R,AC,C,with M. elata,30,high,0,0
+682,82,2,AC30R,AC,C,with M. elata,30,high,1,5.351333333
+683,82,2,AC30R,AC,C,with M. elata,30,high,2,10.133
+684,82,2,AC30R,AC,C,with M. elata,30,high,3,20.85533333
+685,82,2,AC30R,AC,C,with M. elata,30,high,4,26.84133333
+686,83,3,AC30R,AC,C,with M. elata,30,high,0,0
+687,83,3,AC30R,AC,C,with M. elata,30,high,1,6.016666667
+688,83,3,AC30R,AC,C,with M. elata,30,high,2,7.355333333
+689,83,3,AC30R,AC,C,with M. elata,30,high,3,20.87233333
+690,83,3,AC30R,AC,C,with M. elata,30,high,4,27.70133333
+691,84,4,AC30R,AC,C,with M. elata,30,high,0,0
+692,84,4,AC30R,AC,C,with M. elata,30,high,1,4.976666667
+693,84,4,AC30R,AC,C,with M. elata,30,high,2,4.337666667
+694,84,4,AC30R,AC,C,with M. elata,30,high,3,21.78366667
+695,84,4,AC30R,AC,C,with M. elata,30,high,4,24.65333333
+696,85,5,AC30R,AC,C,with M. elata,30,high,0,0
+697,85,5,AC30R,AC,C,with M. elata,30,high,1,4.671
+698,85,5,AC30R,AC,C,with M. elata,30,high,2,8.540333333
+699,85,5,AC30R,AC,C,with M. elata,30,high,3,18.821
+700,85,5,AC30R,AC,C,with M. elata,30,high,4,26.29266667
+776,91,1,BC30R,BC,C,with M. sextelata,30,high,0,0
+777,91,1,BC30R,BC,C,with M. sextelata,30,high,1,5.128666667
+778,91,1,BC30R,BC,C,with M. sextelata,30,high,2,11.64366667
+779,91,1,BC30R,BC,C,with M. sextelata,30,high,3,20.884
+780,91,1,BC30R,BC,C,with M. sextelata,30,high,4,26.13
+781,92,2,BC30R,BC,C,with M. sextelata,30,high,0,0
+782,92,2,BC30R,BC,C,with M. sextelata,30,high,1,4.776
+783,92,2,BC30R,BC,C,with M. sextelata,30,high,2,10.48366667
+784,92,2,BC30R,BC,C,with M. sextelata,30,high,3,21.64466667
+785,92,2,BC30R,BC,C,with M. sextelata,30,high,4,25.45066667
+786,93,3,BC30R,BC,C,with M. sextelata,30,high,0,0
+787,93,3,BC30R,BC,C,with M. sextelata,30,high,1,5.561666667
+788,93,3,BC30R,BC,C,with M. sextelata,30,high,2,11.951
+789,93,3,BC30R,BC,C,with M. sextelata,30,high,3,22.088
+790,93,3,BC30R,BC,C,with M. sextelata,30,high,4,27.37766667
+791,94,4,BC30R,BC,C,with M. sextelata,30,high,0,0
+792,94,4,BC30R,BC,C,with M. sextelata,30,high,1,6.496666667
+793,94,4,BC30R,BC,C,with M. sextelata,30,high,2,14.63666667
+794,94,4,BC30R,BC,C,with M. sextelata,30,high,3,32.061
+795,94,4,BC30R,BC,C,with M. sextelata,30,high,4,35.066
+796,95,5,BC30R,BC,C,with M. sextelata,30,high,0,0
+797,95,5,BC30R,BC,C,with M. sextelata,30,high,1,6.175666667
+798,95,5,BC30R,BC,C,with M. sextelata,30,high,2,13.432
+799,95,5,BC30R,BC,C,with M. sextelata,30,high,3,19.275
+800,95,5,BC30R,BC,C,with M. sextelata,30,high,4,26.33766667
+851,101,1,CD30R,CD,C,with T. rossicum,30,high,0,0
+852,101,1,CD30R,CD,C,with T. rossicum,30,high,1,5.690666667
+853,101,1,CD30R,CD,C,with T. rossicum,30,high,2,9.972686667
+854,101,1,CD30R,CD,C,with T. rossicum,30,high,3,22.15233333
+855,101,1,CD30R,CD,C,with T. rossicum,30,high,4,29.80266667
+856,102,2,CD30R,CD,C,with T. rossicum,30,high,0,0
+857,102,2,CD30R,CD,C,with T. rossicum,30,high,1,5.516666667
+858,102,2,CD30R,CD,C,with T. rossicum,30,high,2,11.07037
+859,102,2,CD30R,CD,C,with T. rossicum,30,high,3,20.44766667
+860,102,2,CD30R,CD,C,with T. rossicum,30,high,4,35.04833333
+861,103,3,CD30R,CD,C,with T. rossicum,30,high,0,0
+862,103,3,CD30R,CD,C,with T. rossicum,30,high,1,5.804666667
+863,103,3,CD30R,CD,C,with T. rossicum,30,high,2,9.278853333
+864,103,3,CD30R,CD,C,with T. rossicum,30,high,3,20.45766667
+865,103,3,CD30R,CD,C,with T. rossicum,30,high,4,28.33666667
+866,104,4,CD30R,CD,C,with T. rossicum,30,high,0,0
+867,104,4,CD30R,CD,C,with T. rossicum,30,high,1,5.178666667
+868,104,4,CD30R,CD,C,with T. rossicum,30,high,2,9.96174
+869,104,4,CD30R,CD,C,with T. rossicum,30,high,3,21.34833333
+870,104,4,CD30R,CD,C,with T. rossicum,30,high,4,26.151
+871,105,5,CD30R,CD,C,with T. rossicum,30,high,0,0
+872,105,5,CD30R,CD,C,with T. rossicum,30,high,1,4.948666667
+873,105,5,CD30R,CD,C,with T. rossicum,30,high,2,8.813013333
+874,105,5,CD30R,CD,C,with T. rossicum,30,high,3,19.32266667
+875,105,5,CD30R,CD,C,with T. rossicum,30,high,4,27.09266667
+1051,121,1,C20P,C,C,monoculture,20,low,0,0
+1052,121,1,C20P,C,C,monoculture,20,low,1,3.563333333
+1053,121,1,C20P,C,C,monoculture,20,low,2,8.96
+1054,121,1,C20P,C,C,monoculture,20,low,3,15.50433333
+1055,121,1,C20P,C,C,monoculture,20,low,4,25.71266667
+1056,122,2,C20P,C,C,monoculture,20,low,0,0
+1057,122,2,C20P,C,C,monoculture,20,low,1,3.032
+1058,122,2,C20P,C,C,monoculture,20,low,2,7.768333333
+1059,122,2,C20P,C,C,monoculture,20,low,3,13.15066667
+1060,122,2,C20P,C,C,monoculture,20,low,4,24.07166667
+1061,123,3,C20P,C,C,monoculture,20,low,0,0
+1062,123,3,C20P,C,C,monoculture,20,low,1,3.370333333
+1063,123,3,C20P,C,C,monoculture,20,low,2,7.514
+1064,123,3,C20P,C,C,monoculture,20,low,3,13.07
+1065,123,3,C20P,C,C,monoculture,20,low,4,17.31533333
+1066,124,4,C20P,C,C,monoculture,20,low,0,0
+1067,124,4,C20P,C,C,monoculture,20,low,1,3.658333333
+1068,124,4,C20P,C,C,monoculture,20,low,2,8.475333333
+1069,124,4,C20P,C,C,monoculture,20,low,3,13.43033333
+1070,124,4,C20P,C,C,monoculture,20,low,4,19.53866667
+1071,125,5,C20P,C,C,monoculture,20,low,0,0
+1072,125,5,C20P,C,C,monoculture,20,low,1,3.166666667
+1073,125,5,C20P,C,C,monoculture,20,low,2,8.153666667
+1074,125,5,C20P,C,C,monoculture,20,low,3,14.18166667
+1075,125,5,C20P,C,C,monoculture,20,low,4,23.086
+1176,136,1,AC20P,AC,C,with M. elata,20,low,0,0
+1177,136,1,AC20P,AC,C,with M. elata,20,low,1,3.614666667
+1178,136,1,AC20P,AC,C,with M. elata,20,low,2,9.705666667
+1179,136,1,AC20P,AC,C,with M. elata,20,low,3,18.27066667
+1180,136,1,AC20P,AC,C,with M. elata,20,low,4,29.404
+1181,137,2,AC20P,AC,C,with M. elata,20,low,0,0
+1182,137,2,AC20P,AC,C,with M. elata,20,low,1,3.837333333
+1183,137,2,AC20P,AC,C,with M. elata,20,low,2,10.326
+1184,137,2,AC20P,AC,C,with M. elata,20,low,3,19.418
+1185,137,2,AC20P,AC,C,with M. elata,20,low,4,31.45933333
+1186,138,3,AC20P,AC,C,with M. elata,20,low,0,0
+1187,138,3,AC20P,AC,C,with M. elata,20,low,1,3.962666667
+1188,138,3,AC20P,AC,C,with M. elata,20,low,2,7.796333333
+1189,138,3,AC20P,AC,C,with M. elata,20,low,3,13.60166667
+1190,138,3,AC20P,AC,C,with M. elata,20,low,4,18.964
+1191,139,4,AC20P,AC,C,with M. elata,20,low,0,0
+1192,139,4,AC20P,AC,C,with M. elata,20,low,1,3.555
+1193,139,4,AC20P,AC,C,with M. elata,20,low,2,7.912666667
+1194,139,4,AC20P,AC,C,with M. elata,20,low,3,11.31433333
+1195,139,4,AC20P,AC,C,with M. elata,20,low,4,19.369
+1196,140,5,AC20P,AC,C,with M. elata,20,low,0,0
+1197,140,5,AC20P,AC,C,with M. elata,20,low,1,3.713
+1198,140,5,AC20P,AC,C,with M. elata,20,low,2,8.261
+1199,140,5,AC20P,AC,C,with M. elata,20,low,3,15.913
+1200,140,5,AC20P,AC,C,with M. elata,20,low,4,26.242
+1276,146,1,BC20P,BC,C,with M. sextelata,20,low,0,0
+1277,146,1,BC20P,BC,C,with M. sextelata,20,low,1,3.451666667
+1278,146,1,BC20P,BC,C,with M. sextelata,20,low,2,9.433333333
+1279,146,1,BC20P,BC,C,with M. sextelata,20,low,3,15.82166667
+1280,146,1,BC20P,BC,C,with M. sextelata,20,low,4,26.55933333
+1281,147,2,BC20P,BC,C,with M. sextelata,20,low,0,0
+1282,147,2,BC20P,BC,C,with M. sextelata,20,low,1,3.319333333
+1283,147,2,BC20P,BC,C,with M. sextelata,20,low,2,9.038666667
+1284,147,2,BC20P,BC,C,with M. sextelata,20,low,3,17.16
+1285,147,2,BC20P,BC,C,with M. sextelata,20,low,4,25.68333333
+1286,148,3,BC20P,BC,C,with M. sextelata,20,low,0,0
+1287,148,3,BC20P,BC,C,with M. sextelata,20,low,1,3.812
+1288,148,3,BC20P,BC,C,with M. sextelata,20,low,2,7.776666667
+1289,148,3,BC20P,BC,C,with M. sextelata,20,low,3,13.76366667
+1290,148,3,BC20P,BC,C,with M. sextelata,20,low,4,21.081
+1291,149,4,BC20P,BC,C,with M. sextelata,20,low,0,0
+1292,149,4,BC20P,BC,C,with M. sextelata,20,low,1,3.124666667
+1293,149,4,BC20P,BC,C,with M. sextelata,20,low,2,8.219333333
+1294,149,4,BC20P,BC,C,with M. sextelata,20,low,3,14.92033333
+1295,149,4,BC20P,BC,C,with M. sextelata,20,low,4,23.85766667
+1296,150,5,BC20P,BC,C,with M. sextelata,20,low,0,0
+1297,150,5,BC20P,BC,C,with M. sextelata,20,low,1,3.909333333
+1298,150,5,BC20P,BC,C,with M. sextelata,20,low,2,8.413666667
+1299,150,5,BC20P,BC,C,with M. sextelata,20,low,3,15.96466667
+1300,150,5,BC20P,BC,C,with M. sextelata,20,low,4,25.32166667
+1351,156,1,CD20P,CD,C,with T. rossicum,20,low,0,0
+1352,156,1,CD20P,CD,C,with T. rossicum,20,low,1,3.566
+1353,156,1,CD20P,CD,C,with T. rossicum,20,low,2,11.03566667
+1354,156,1,CD20P,CD,C,with T. rossicum,20,low,3,19.64866667
+1355,156,1,CD20P,CD,C,with T. rossicum,20,low,4,30.503
+1356,157,2,CD20P,CD,C,with T. rossicum,20,low,0,0
+1357,157,2,CD20P,CD,C,with T. rossicum,20,low,1,3.273333333
+1358,157,2,CD20P,CD,C,with T. rossicum,20,low,2,8.664
+1359,157,2,CD20P,CD,C,with T. rossicum,20,low,3,15.93166667
+1360,157,2,CD20P,CD,C,with T. rossicum,20,low,4,23.471
+1361,158,3,CD20P,CD,C,with T. rossicum,20,low,0,0
+1362,158,3,CD20P,CD,C,with T. rossicum,20,low,1,3.292333333
+1363,158,3,CD20P,CD,C,with T. rossicum,20,low,2,12.98433333
+1364,158,3,CD20P,CD,C,with T. rossicum,20,low,3,21.47833333
+1365,158,3,CD20P,CD,C,with T. rossicum,20,low,4,32.20733333
+1366,159,4,CD20P,CD,C,with T. rossicum,20,low,0,0
+1367,159,4,CD20P,CD,C,with T. rossicum,20,low,1,3.308666667
+1368,159,4,CD20P,CD,C,with T. rossicum,20,low,2,7.397666667
+1369,159,4,CD20P,CD,C,with T. rossicum,20,low,3,15.09333333
+1370,159,4,CD20P,CD,C,with T. rossicum,20,low,4,17.985
+1371,160,5,CD20P,CD,C,with T. rossicum,20,low,0,0
+1372,160,5,CD20P,CD,C,with T. rossicum,20,low,1,3.378
+1373,160,5,CD20P,CD,C,with T. rossicum,20,low,2,8.319
+1374,160,5,CD20P,CD,C,with T. rossicum,20,low,3,15.80466667
+1375,160,5,CD20P,CD,C,with T. rossicum,20,low,4,26.025
+1551,176,1,C30P,C,C,monoculture,30,low,0,0
+1552,176,1,C30P,C,C,monoculture,30,low,1,4.157333333
+1553,176,1,C30P,C,C,monoculture,30,low,2,8.445
+1554,176,1,C30P,C,C,monoculture,30,low,3,18.957
+1555,176,1,C30P,C,C,monoculture,30,low,4,41.879
+1556,177,2,C30P,C,C,monoculture,30,low,0,0
+1557,177,2,C30P,C,C,monoculture,30,low,1,5.051
+1558,177,2,C30P,C,C,monoculture,30,low,2,11.33166667
+1559,177,2,C30P,C,C,monoculture,30,low,3,16.17266667
+1560,177,2,C30P,C,C,monoculture,30,low,4,25.026
+1561,178,3,C30P,C,C,monoculture,30,low,0,0
+1562,178,3,C30P,C,C,monoculture,30,low,1,4.715333333
+1563,178,3,C30P,C,C,monoculture,30,low,2,10.86766667
+1564,178,3,C30P,C,C,monoculture,30,low,3,20.033
+1565,178,3,C30P,C,C,monoculture,30,low,4,30.373
+1566,179,4,C30P,C,C,monoculture,30,low,0,0
+1567,179,4,C30P,C,C,monoculture,30,low,1,NA
+1568,179,4,C30P,C,C,monoculture,30,low,2,10.18633333
+1569,179,4,C30P,C,C,monoculture,30,low,3,19.387
+1570,179,4,C30P,C,C,monoculture,30,low,4,25.99833333
+1571,180,5,C30P,C,C,monoculture,30,low,0,0
+1572,180,5,C30P,C,C,monoculture,30,low,1,4.262666667
+1573,180,5,C30P,C,C,monoculture,30,low,2,10.488
+1574,180,5,C30P,C,C,monoculture,30,low,3,20.46266667
+1575,180,5,C30P,C,C,monoculture,30,low,4,27.56366667
+1676,191,1,AC30P,AC,C,with M. elata,30,low,0,0
+1677,191,1,AC30P,AC,C,with M. elata,30,low,1,4.828333333
+1678,191,1,AC30P,AC,C,with M. elata,30,low,2,8.744666667
+1679,191,1,AC30P,AC,C,with M. elata,30,low,3,31.15633333
+1680,191,1,AC30P,AC,C,with M. elata,30,low,4,33.39433333
+1681,192,2,AC30P,AC,C,with M. elata,30,low,0,0
+1682,192,2,AC30P,AC,C,with M. elata,30,low,1,4.246666667
+1683,192,2,AC30P,AC,C,with M. elata,30,low,2,6.264333333
+1684,192,2,AC30P,AC,C,with M. elata,30,low,3,20.30866667
+1685,192,2,AC30P,AC,C,with M. elata,30,low,4,25.709
+1686,193,3,AC30P,AC,C,with M. elata,30,low,0,0
+1687,193,3,AC30P,AC,C,with M. elata,30,low,1,4.072
+1688,193,3,AC30P,AC,C,with M. elata,30,low,2,6.000333333
+1689,193,3,AC30P,AC,C,with M. elata,30,low,3,20.74866667
+1690,193,3,AC30P,AC,C,with M. elata,30,low,4,25.69266667
+1691,194,4,AC30P,AC,C,with M. elata,30,low,0,0
+1692,194,4,AC30P,AC,C,with M. elata,30,low,1,3.532666667
+1693,194,4,AC30P,AC,C,with M. elata,30,low,2,7.176
+1694,194,4,AC30P,AC,C,with M. elata,30,low,3,16.75466667
+1695,194,4,AC30P,AC,C,with M. elata,30,low,4,21.861
+1696,195,5,AC30P,AC,C,with M. elata,30,low,0,0
+1697,195,5,AC30P,AC,C,with M. elata,30,low,1,4.014
+1698,195,5,AC30P,AC,C,with M. elata,30,low,2,4.604
+1699,195,5,AC30P,AC,C,with M. elata,30,low,3,19.28666667
+1700,195,5,AC30P,AC,C,with M. elata,30,low,4,24.561
+1776,201,1,BC30P,BC,C,with M. sextelata,30,low,0,0
+1777,201,1,BC30P,BC,C,with M. sextelata,30,low,1,4.307666667
+1778,201,1,BC30P,BC,C,with M. sextelata,30,low,2,10.372
+1779,201,1,BC30P,BC,C,with M. sextelata,30,low,3,22.099
+1780,201,1,BC30P,BC,C,with M. sextelata,30,low,4,27.29766667
+1781,202,2,BC30P,BC,C,with M. sextelata,30,low,0,0
+1782,202,2,BC30P,BC,C,with M. sextelata,30,low,1,5.263333333
+1783,202,2,BC30P,BC,C,with M. sextelata,30,low,2,11.57866667
+1784,202,2,BC30P,BC,C,with M. sextelata,30,low,3,19.03533333
+1785,202,2,BC30P,BC,C,with M. sextelata,30,low,4,28.55
+1786,203,3,BC30P,BC,C,with M. sextelata,30,low,0,0
+1787,203,3,BC30P,BC,C,with M. sextelata,30,low,1,3.701333333
+1788,203,3,BC30P,BC,C,with M. sextelata,30,low,2,14.247
+1789,203,3,BC30P,BC,C,with M. sextelata,30,low,3,25.394
+1790,203,3,BC30P,BC,C,with M. sextelata,30,low,4,31.55
+1791,204,4,BC30P,BC,C,with M. sextelata,30,low,0,0
+1792,204,4,BC30P,BC,C,with M. sextelata,30,low,1,4.257666667
+1793,204,4,BC30P,BC,C,with M. sextelata,30,low,2,8.211333333
+1794,204,4,BC30P,BC,C,with M. sextelata,30,low,3,15.82766667
+1795,204,4,BC30P,BC,C,with M. sextelata,30,low,4,20.82666667
+1796,205,5,BC30P,BC,C,with M. sextelata,30,low,0,0
+1797,205,5,BC30P,BC,C,with M. sextelata,30,low,1,4.359666667
+1798,205,5,BC30P,BC,C,with M. sextelata,30,low,2,10.003
+1799,205,5,BC30P,BC,C,with M. sextelata,30,low,3,19.31633333
+1800,205,5,BC30P,BC,C,with M. sextelata,30,low,4,26.68366667
+1851,211,1,CD30P,CD,C,with T. rossicum,30,low,0,0
+1852,211,1,CD30P,CD,C,with T. rossicum,30,low,1,3.953
+1853,211,1,CD30P,CD,C,with T. rossicum,30,low,2,27.198
+1854,211,1,CD30P,CD,C,with T. rossicum,30,low,3,30.58666667
+1855,211,1,CD30P,CD,C,with T. rossicum,30,low,4,32.07066667
+1856,212,2,CD30P,CD,C,with T. rossicum,30,low,0,0
+1857,212,2,CD30P,CD,C,with T. rossicum,30,low,1,4.023666667
+1858,212,2,CD30P,CD,C,with T. rossicum,30,low,2,9.66
+1859,212,2,CD30P,CD,C,with T. rossicum,30,low,3,20.74933333
+1860,212,2,CD30P,CD,C,with T. rossicum,30,low,4,26.38933333
+1861,213,3,CD30P,CD,C,with T. rossicum,30,low,0,0
+1862,213,3,CD30P,CD,C,with T. rossicum,30,low,1,4.567666667
+1863,213,3,CD30P,CD,C,with T. rossicum,30,low,2,9.642666667
+1864,213,3,CD30P,CD,C,with T. rossicum,30,low,3,15.683
+1865,213,3,CD30P,CD,C,with T. rossicum,30,low,4,19.06266667
+1866,214,4,CD30P,CD,C,with T. rossicum,30,low,0,0
+1867,214,4,CD30P,CD,C,with T. rossicum,30,low,1,4.606666667
+1868,214,4,CD30P,CD,C,with T. rossicum,30,low,2,11.05866667
+1869,214,4,CD30P,CD,C,with T. rossicum,30,low,3,19.26766667
+1870,214,4,CD30P,CD,C,with T. rossicum,30,low,4,23.329
+1871,215,5,CD30P,CD,C,with T. rossicum,30,low,0,0
+1872,215,5,CD30P,CD,C,with T. rossicum,30,low,1,3.542
+1873,215,5,CD30P,CD,C,with T. rossicum,30,low,2,8.735
+1874,215,5,CD30P,CD,C,with T. rossicum,30,low,3,19.864
+1875,215,5,CD30P,CD,C,with T. rossicum,30,low,4,23.922

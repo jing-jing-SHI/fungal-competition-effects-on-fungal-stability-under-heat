@@ -1,0 +1,81 @@
+ID,Rep,Code,Letter,Species,Culture,Temperature,TEMP,Nutrient,Growth_rate_1,Growth_rate_2
+6,1,B20R,B,M. sextelata,mono,control,1,high,0.267784722,0.604784722
+7,2,B20R,B,M. sextelata,mono,control,1,high,0.330694444,0.5501875
+8,3,B20R,B,M. sextelata,mono,control,1,high,0.279777778,0.581368056
+9,4,B20R,B,M. sextelata,mono,control,1,high,0.276534722,0.585534722
+10,5,B20R,B,M. sextelata,mono,control,1,high,0.239777778,0.594388889
+21,1,AB20R,AB,M. sextelata,with M. elata,control,1,high,0.310854167,0.430923611
+22,2,AB20R,AB,M. sextelata,with M. elata,control,1,high,0.379944444,0.375895833
+23,3,AB20R,AB,M. sextelata,with M. elata,control,1,high,0.405159722,0.373416667
+24,4,AB20R,AB,M. sextelata,with M. elata,control,1,high,0.415868056,0.325791667
+25,5,AB20R,AB,M. sextelata,with M. elata,control,1,high,0.446020833,0.319895833
+36,1,BC20R,BC,M. sextelata,with T. atroviride,control,1,high,0.260944444,0.0720625
+37,2,BC20R,BC,M. sextelata,with T. atroviride,control,1,high,0.354784722,0.396104167
+38,3,BC20R,BC,M. sextelata,with T. atroviride,control,1,high,0.375083333,0.389875
+39,4,BC20R,BC,M. sextelata,with T. atroviride,control,1,high,0.297340278,0.254666667
+40,5,BC20R,BC,M. sextelata,with T. atroviride,control,1,high,0.265368056,0.216159722
+41,1,BD20R,BD,M. sextelata,with T. rossicum,control,1,high,0.242340278,0.5268125
+42,2,BD20R,BD,M. sextelata,with T. rossicum,control,1,high,0.364194444,0.421430556
+43,3,BD20R,BD,M. sextelata,with T. rossicum,control,1,high,0.3130625,0.459430556
+44,4,BD20R,BD,M. sextelata,with T. rossicum,control,1,high,0.351729167,0.402006944
+45,5,BD20R,BD,M. sextelata,with T. rossicum,control,1,high,0.390541667,0.334715278
+61,1,B30R,B,M. sextelata,mono,heat,2,high,0.326368056,0.492263889
+62,2,B30R,B,M. sextelata,mono,heat,2,high,0.33775,0.492520833
+63,3,B30R,B,M. sextelata,mono,heat,2,high,0.2715625,0.547027778
+64,4,B30R,B,M. sextelata,mono,heat,2,high,0.297736111,0.544222222
+65,5,B30R,B,M. sextelata,mono,heat,2,high,0.241277778,0.588277778
+76,1,AB30R,AB,M. sextelata,with M. elata,heat,2,high,0.314340278,0.428763889
+77,2,AB30R,AB,M. sextelata,with M. elata,heat,2,high,0.308527778,0.459694444
+78,3,AB30R,AB,M. sextelata,with M. elata,heat,2,high,0.280340278,0.453875
+79,4,AB30R,AB,M. sextelata,with M. elata,heat,2,high,0.291875,0.490166667
+80,5,AB30R,AB,M. sextelata,with M. elata,heat,2,high,0.316715278,0.464625
+91,1,BC30R,BC,M. sextelata,with T. atroviride,heat,2,high,0.201854167,0.3621875
+92,2,BC30R,BC,M. sextelata,with T. atroviride,heat,2,high,0.232826389,0.247236111
+93,3,BC30R,BC,M. sextelata,with T. atroviride,heat,2,high,0.226229167,0.449763889
+94,4,BC30R,BC,M. sextelata,with T. atroviride,heat,2,high,0.244534722,0.218791667
+95,5,BC30R,BC,M. sextelata,with T. atroviride,heat,2,high,0.302465278,0.433819444
+96,1,BD30R,BD,M. sextelata,with T. rossicum,heat,2,high,0.224484792,0.516327708
+97,2,BD30R,BD,M. sextelata,with T. rossicum,heat,2,high,0.277606458,0.478712986
+98,3,BD30R,BD,M. sextelata,with T. rossicum,heat,2,high,0.265723194,0.46353375
+99,4,BD30R,BD,M. sextelata,with T. rossicum,heat,2,high,0.235509028,0.513164583
+100,5,BD30R,BD,M. sextelata,with T. rossicum,heat,2,high,0.251159236,0.504028264
+116,1,B20P,B,M. sextelata,mono,control,1,low,0.425680556,0.444020833
+117,2,B20P,B,M. sextelata,mono,control,1,low,0.356611111,0.4968125
+118,3,B20P,B,M. sextelata,mono,control,1,low,0.393881944,0.468840278
+119,4,B20P,B,M. sextelata,mono,control,1,low,0.411277778,0.457340278
+120,5,B20P,B,M. sextelata,mono,control,1,low,0.348083333,0.510333333
+131,1,AB20P,AB,M. sextelata,with M. elata,control,1,low,0.397513889,0.321236111
+132,2,AB20P,AB,M. sextelata,with M. elata,control,1,low,0.450458333,0.296131944
+133,3,AB20P,AB,M. sextelata,with M. elata,control,1,low,0.400229167,0.326048611
+134,4,AB20P,AB,M. sextelata,with M. elata,control,1,low,0.458798611,0.299854167
+135,5,AB20P,AB,M. sextelata,with M. elata,control,1,low,0.412340278,0.332006944
+146,1,BC20P,BC,M. sextelata,with T. atroviride,control,1,low,0.342583333,0.413743056
+147,2,BC20P,BC,M. sextelata,with T. atroviride,control,1,low,0.434215278,0.337055556
+148,3,BC20P,BC,M. sextelata,with T. atroviride,control,1,low,0.348868056,0.442319444
+149,4,BC20P,BC,M. sextelata,with T. atroviride,control,1,low,0.335965278,0.478118056
+150,5,BC20P,BC,M. sextelata,with T. atroviride,control,1,low,0.276444444,0.477333333
+151,1,BD20P,BD,M. sextelata,with T. rossicum,control,1,low,0.3834375,0.415270833
+152,2,BD20P,BD,M. sextelata,with T. rossicum,control,1,low,0.394256944,0.409666667
+153,3,BD20P,BD,M. sextelata,with T. rossicum,control,1,low,0.480208333,0.302361111
+154,4,BD20P,BD,M. sextelata,with T. rossicum,control,1,low,0.509131944,0.279069444
+155,5,BD20P,BD,M. sextelata,with T. rossicum,control,1,low,0.276833333,0.4515625
+171,1,B30P,B,M. sextelata,mono,heat,2,low,0.1943125,0.528208333
+172,2,B30P,B,M. sextelata,mono,heat,2,low,0.2378125,0.376263889
+173,3,B30P,B,M. sextelata,mono,heat,2,low,0.259354167,0.578506944
+174,4,B30P,B,M. sextelata,mono,heat,2,low,0.268298611,0.588465278
+175,5,B30P,B,M. sextelata,mono,heat,2,low,0.285979167,0.561534722
+186,1,AB30P,AB,M. sextelata,with M. elata,heat,2,low,0.307486111,0.420125
+187,2,AB30P,AB,M. sextelata,with M. elata,heat,2,low,0.265875,0.435291667
+188,3,AB30P,AB,M. sextelata,with M. elata,heat,2,low,0.110145833,0.578173611
+189,4,AB30P,AB,M. sextelata,with M. elata,heat,2,low,0.295770833,0.422555556
+190,5,AB30P,AB,M. sextelata,with M. elata,heat,2,low,0.176256944,0.563854167
+201,1,BC30P,BC,M. sextelata,with T. atroviride,heat,2,low,0.163881944,0.374680556
+202,2,BC30P,BC,M. sextelata,with T. atroviride,heat,2,low,0.251486111,0.45325
+203,3,BC30P,BC,M. sextelata,with T. atroviride,heat,2,low,0.261611111,0.392375
+204,4,BC30P,BC,M. sextelata,with T. atroviride,heat,2,low,0.263659722,0.473090278
+205,5,BC30P,BC,M. sextelata,with T. atroviride,heat,2,low,0.250131944,0.448958333
+206,1,BD30P,BD,M. sextelata,with T. rossicum,heat,2,low,0.165756944,0.325375
+207,2,BD30P,BD,M. sextelata,with T. rossicum,heat,2,low,0.200993056,0.574798611
+208,3,BD30P,BD,M. sextelata,with T. rossicum,heat,2,low,0.277576389,0.461194444
+209,4,BD30P,BD,M. sextelata,with T. rossicum,heat,2,low,0.23475,0.495555556
+210,5,BD30P,BD,M. sextelata,with T. rossicum,heat,2,low,0.346451389,0.403520833

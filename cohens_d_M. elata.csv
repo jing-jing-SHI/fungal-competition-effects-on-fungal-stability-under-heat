@@ -1,0 +1,17 @@
+Cohens_d,CI,CI_low,CI_high,Comparison,Nutrient,Response,Species,Competitor,Culture
+-6.970379594,0.95,-10.51891475,-3.385150436,Me_mono_low_1,low,resistance,M. elata,none,monoculture
+2.385088284,0.95,0.657171853,4.036315324,Me_mono_low_2,low,recovery,M. elata,none,monoculture
+-4.069694461,0.95,-6.352636875,-1.721752998,Me_mono_high_1,high,resistance,M. elata,none,monoculture
+4.884827878,0.95,2.203239778,7.509967966,Me_mono_high_2,high,recovery,M. elata,none,monoculture
+-14.00101411,0.95,-20.82924734,-7.177903851,Me_Ms_low_1,low,resistance,M. elata,M. sextelata,pairwise culture
+4.889887992,0.95,2.206183948,7.517197037,Me_Ms_low_2,low,recovery,M. elata,M. sextelata,pairwise culture
+-4.287907648,0.95,-6.660905935,-1.852187446,Me_Ms_high_1,high,resistance,M. elata,M. sextelata,pairwise culture
+0.935051305,0.95,-0.409142943,2.22870746,Me_Ms_high_2,high,recovery,M. elata,M. sextelata,pairwise culture
+0.921649248,0.95,-0.420076732,2.213390741,Me_Ta_low_1,low,resistance,M. elata,T. atroviride,pairwise culture
+-3.111728453,0.95,-5.018177,-1.131458273,Me_Ta_low_2,low,recovery,M. elata,T. atroviride,pairwise culture
+-7.37193443,0.95,-11.1030046,-3.607456049,Me_Ta_high_1,high,resistance,M. elata,T. atroviride,pairwise culture
+-2.764035555,0.95,-4.544153163,-0.908041114,Me_Ta_high_2,high,recovery,M. elata,T. atroviride,pairwise culture
+-4.246055633,0.95,-6.601683388,-1.827266643,Me_Tr_low_1,low,resistance,M. elata,T. rossicum,pairwise culture
+4.901144438,0.95,2.212731531,7.533279517,Me_Tr_low_2,low,recovery,M. elata,T. rossicum,pairwise culture
+-5.467145823,0.95,-8.344692952,-2.539099762,Me_Tr_high_1,high,resistance,M. elata,T. rossicum,pairwise culture
+-0.764028341,0.95,-2.035624926,0.550575845,Me_Tr_high_2,high,recovery,M. elata,T. rossicum,pairwise culture
